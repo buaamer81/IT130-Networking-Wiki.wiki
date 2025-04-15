@@ -1,89 +1,92 @@
 # 🧠 IT130 Networking Wiki
-> Knowledge Base for Networking Concepts, Labs, Terms, and Exam Preparation  
-> Based on Mike Meyers' CompTIA Network+ (6th Edition)
+
+Welcome to your Networking Knowledge Base!
+
+Built for:  
+- IT130 Class Students  
+- CompTIA Network+ Preparation  
+- Practical Real-World Networking Knowledge  
 
 ---
 
-## 📚 Chapters
+## 📚 Chapters (Lessons & Concepts)
 
-| Chapter | Title | Link |
-|---------|------------------------------|------|
-| 1 | [[Chapters/Chapter 1: CompTIA Network+ Overview]] | Overview of Certification & Exam |
-| 2 | [[Chapters/Chapter 2: Network Models]] | OSI & TCP/IP Models, Encapsulation |
-| 3 | [[Chapters/Chapter 3: Cabling and Topology]] | Topologies, Cables, Connectors |
-| 4 | [[Chapters/Chapter 4: Ethernet Basics]] | Frames, MAC Address, CSMA/CD |
-| 5 | [[Chapters/Chapter 5: Modern Ethernet]] | Fast Ethernet, Gigabit, Fiber |
-| 6 | [[Chapters/Chapter 6: Installing a Physical Network]] | Hardware Setup, Tools |
-| 7 | [[Chapters/Chapter 7: TCP/IP Basics]] | IPv4/IPv6, Subnetting, Protocols |
-| 8 | [[Chapters/Chapter 8: Routing]] | Routers, NAT, Routing Protocols |
-| 9 | [[Chapters/Chapter 9: TCP/IP Applications]] | DHCP, DNS, FTP, Web Protocols |
+1. [[Chapter 1]] - CompTIA Network+ Overview  
+2. [[Chapter 2]] - Network Models (OSI & TCP/IP)  
+3. [[Chapter 3]] - Cabling and Topology  
+4. [[Chapter 4]] - Ethernet Basics  
+5. [[Chapter 5]] - Modern Ethernet  
+6. [[Chapter 6]] - Installing a Physical Network  
+7. [[Chapter 7]] - TCP/IP Basics  
+8. [[Chapter 8]] - Routing  
+9. [[Chapter 9]] - TCP/IP Applications  
 
 ---
 
-## 🔤 Glossary (Key Terms & Concepts)
+## 🔤 Glossary (Terms & Definitions)
 
 | Term | Link |
 |------|------|
-| [[Glossary/MAC Address]] | Unique Hardware Identifier |
-| [[Glossary/IP Address]] | Logical Network Address |
-| [[Glossary/Switch]] | Layer 2 Device |
-| [[Glossary/Router]] | Layer 3 Device |
-| [[Glossary/DHCP]] | Dynamic IP Assignment |
-| [[Glossary/NAT]] | Private to Public IP Translation |
-| [[Glossary/VLAN]] | Virtual LAN |
-| [[Glossary/OSI Model]] | 7-Layer Network Model |
-| [[Glossary/TCP]] | Reliable Transport Protocol |
-| [[Glossary/UDP]] | Unreliable, Fast Transport Protocol |
+| [[MAC Address]] | Unique hardware identifier on devices |
+| [[IP Address]] | Logical address in TCP/IP |
+| [[Switch]] | Layer 2 device in a network |
+| [[Router]] | Layer 3 device for forwarding packets |
+| [[DHCP]] | Dynamic Host Configuration Protocol |
+| [[NAT]] | Network Address Translation |
+| [[VLAN]] | Virtual Local Area Network |
+| [[OSI Model]] | The 7-layer network framework |
+| [[TCP]] | Reliable transport protocol |
+| [[UDP]] | Connectionless fast protocol |
 
-*(More Terms Coming...)*
+*(More terms coming as you build!)*
 
 ---
 
-## 🧪 Labs (Hands-On Practice)
+## 🧪 Labs (Hands-on Practice)
 
-- [[Labs/Lab 1: Identify Network Components]]
-- [[Labs/Lab 2: Subnetting Practice]]
-- [[Labs/Lab 3: Use Command Line Tools]]
+- [[Lab 1]] - Identify Network Components  
+- [[Lab 2]] - Subnetting Practice  
+- [[Lab 3]] - Basic Command Line Tools  
 
 ---
 
 ## 📊 Diagrams (Visual Learning)
 
-- [[Diagrams/OSI Layer Diagram]]
-- [[Diagrams/Ethernet Frame Format]]
-- [[Diagrams/IP Address Classes]]
-- [[Diagrams/Subnet Mask Table]]
+- [[OSI Layer Diagram]]  
+- [[Ethernet Frame Diagram]]  
+- [[IP Address Classes Chart]]  
+- [[Subnet Mask Table]]  
 
 ---
 
-## 📝 Practice Tests
+## 📝 Practice Tests (Self-Check Quizzes)
 
-- [[Practice Tests/Chapter 1 Quiz]]
-- [[Practice Tests/Chapter 2 Quiz]]
-- [[Practice Tests/Chapter 3 Quiz]]
-
----
-
-## 📚 Resources
-
-- [[Resources/Study Tips]]
-- [[Resources/Useful Tools]]
-- [[Resources/Command Line Cheat Sheet]]
-- [[Resources/Downloadable PDFs]]
+- [[Chapter 1 Quiz]]  
+- [[Chapter 2 Quiz]]  
+- [[Chapter 3 Quiz]]  
 
 ---
 
-## ✍️ Contribute to this Wiki!
+## 📚 Resources (Helpful Stuff)
 
-Help us improve:
-- Add more Glossary Terms
-- Expand Lab Exercises
-- Share Diagrams
-- Suggest Practice Questions
-
-Fork → Edit → Pull Request 💡
+- [[Study Tips]]  
+- [[Command Line Cheat Sheet]]  
+- [[Useful Tools]]  
+- [[Downloadable PDF Notes]]  
 
 ---
 
-> Built with ❤️ for IT130 Networking Students  
-> Organized by [[RAMI BUAAMER]]
+## ✍️ Contribute to This Wiki
+
+- Add more Glossary Terms  
+- Expand Labs  
+- Suggest Quiz Questions  
+- Improve Diagrams  
+- Share Knowledge!
+
+Fork → Edit → Pull Request → Merge 🔥
+
+---
+
+> Built & Maintained with ❤️ for IT130 Networking Class  
+> By: RAMI BUAAMER  
