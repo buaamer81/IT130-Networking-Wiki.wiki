@@ -5,7 +5,7 @@
 ## Summary
 This chapter explains the basics of Ethernet — the most widely used networking technology in the world.
 
-It covers how Ethernet transmits data, how Ethernet frames are structured, [[MAC addressing]], and the role of hubs and switches.
+It covers how Ethernet transmits data, how Ethernet frames are structured, [[unique identifier|MAC Address]], and the role of hubs and switches.
 
 ---
 
