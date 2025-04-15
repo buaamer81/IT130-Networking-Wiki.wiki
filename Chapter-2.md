@@ -22,7 +22,7 @@ Understanding these models is crucial for troubleshooting, design, and real-life
 ---
 
 ### OSI Model → The 7 Layers
-- [[OSI Model Overview]]
+- [[OSI Model Overview|OSI Model]]
   - [[Layer 7: Application Layer]]
   - [[Layer 6: Presentation Layer]]
   - [[Layer 5: Session Layer]]
@@ -34,7 +34,7 @@ Understanding these models is crucial for troubleshooting, design, and real-life
 ---
 
 ### TCP/IP Model → The 4 Layers
-- [[TCP/IP Model Overview|OSI Model]]
+- [[TCP/IP Model Overview]]
   - Application Layer
   - Transport Layer
   - Internet Layer
