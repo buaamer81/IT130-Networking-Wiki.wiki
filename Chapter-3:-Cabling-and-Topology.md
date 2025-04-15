@@ -31,6 +31,7 @@ This chapter explains:
 ### 1. Twisted Pair
 - UTP (Unshielded Twisted Pair)
 - STP (Shielded Twisted Pair)
+- Twisted Pair cables like [[Glossary/UTP]] and [[Glossary/STP]] are common in Ethernet networks.
 
 Common Categories:
 | Cable Type | Speed | Max Length |
@@ -90,7 +91,7 @@ Connectors:
 - Cable Tester (verify connections)
 - Punchdown Tool (connect cables to patch panels)
 - Tone Generator & Probe (locate cables)
-
+- A device like a [[Glossary/Switch]] uses [[Glossary/MAC Address]] to forward data.
 ---
 
 ## Sample Practice Questions
