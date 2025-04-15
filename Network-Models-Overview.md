@@ -34,7 +34,7 @@ Think of it like a blueprint or a recipe — it ensures devices from different m
 | Model | Layers | Used For |
 |-------|--------|----------|
 | [[OSI Model]] | 7 | Conceptual understanding |
-| [[[tcp|TCP IP Model Overview]]] | 4 | Real-world communication |
+| [TCP IP Model Overview] | 4 | Real-world communication |
 
 ---
 
