@@ -8,7 +8,7 @@ This chapter explains how devices communicate across networks using models that 
 
 The two primary models are:
 - [[OSI Model]] — Theoretical 7-layer model for understanding networking communication.
-- [[TCP/IP Model]] — Practical 4-layer model used in real-world networking.
+- [[TCP/IP Model|TCP IP Model Overview]] — Practical 4-layer model used in real-world networking.
 
 Understanding these models is crucial for troubleshooting, design, and real-life networking skills.
 
