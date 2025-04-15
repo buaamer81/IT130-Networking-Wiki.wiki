@@ -13,8 +13,7 @@ It divides network functions into **seven distinct layers**, each with its own r
 
 ![OSI Model Diagram](osi_layer_diagram.png)
 
-*(Replace with your actual uploaded file name and location if needed)*
-
+![image](https://github.com/user-attachments/assets/39f93dbe-d699-4a41-9dce-484348664844)
 ---
 
 ## 🧱 OSI Layers (Top to Bottom)
