@@ -1,11 +1,7 @@
 # 🧠 IT130 Networking Wiki
 
-Welcome to your Networking Knowledge Base!
-
-Built for:  
-- IT130 Class Students  
-- CompTIA Network+ Preparation  
-- Practical Real-World Networking Knowledge  
+Your official knowledge base for Networking Concepts, Labs, Terms, and Exam Preparation.  
+Built for IT130 Class Students based on Mike Meyers' CompTIA Network+ (6th Edition).
 
 ---
 
@@ -23,51 +19,35 @@ Built for:
 
 ---
 
-## 🔤 Glossary (Terms & Definitions)
+## 🔤 Glossary
 
-| Term | Link |
-|------|------|
-| [[MAC Address]] | Unique hardware identifier on devices |
-| [[IP Address]] | Logical address in TCP/IP |
-| [[Switch]] | Layer 2 device in a network |
-| [[Router]] | Layer 3 device for forwarding packets |
-| [[DHCP]] | Dynamic Host Configuration Protocol |
-| [[NAT]] | Network Address Translation |
-| [[VLAN]] | Virtual Local Area Network |
-| [[OSI Model]] | The 7-layer network framework |
-| [[TCP]] | Reliable transport protocol |
-| [[UDP]] | Connectionless fast protocol |
-
-*(More terms coming as you build!)*
+→ Go to: [[Glossary]]  
+*A central place to search & learn networking terms.*
 
 ---
 
-## 🧪 Labs (Hands-on Practice)
+## 🧪 Labs
 
-- [[Lab 1]] - Identify Network Components  
-- [[Lab 2]] - Subnetting Practice  
-- [[Lab 3]] - Basic Command Line Tools  
-
----
-
-## 📊 Diagrams (Visual Learning)
-
-- [[OSI Layer Diagram]]  
-- [[Ethernet Frame Diagram]]  
-- [[IP Address Classes Chart]]  
-- [[Subnet Mask Table]]  
+→ Go to: [[Labs]]  
+*Hands-on lab exercises and practice tasks.*
 
 ---
 
-## 📝 Practice Tests (Self-Check Quizzes)
+## 📊 Diagrams
 
-- [[Chapter 1 Quiz]]  
-- [[Chapter 2 Quiz]]  
-- [[Chapter 3 Quiz]]  
+→ Go to: [[Diagrams]]  
+*Network diagrams, charts, and visual learning aids.*
 
 ---
 
-## 📚 Resources (Helpful Stuff)
+## 📝 Practice Tests
+
+→ Go to: [[Practice Tests]]  
+*Quizzes and practice questions for self-testing.*
+
+---
+
+## 📚 Resources
 
 - [[Study Tips]]  
 - [[Command Line Cheat Sheet]]  
@@ -89,4 +69,4 @@ Fork → Edit → Pull Request → Merge 🔥
 ---
 
 > Built & Maintained with ❤️ for IT130 Networking Class  
-> By: RAMI BUAAMER  
+> By: RAMI BUAAMER
