@@ -1,64 +1,89 @@
 # 🧠 IT130 Networking Wiki
-
-Welcome to the official **IT130 Networking Wiki** — a knowledge base designed to help you master networking concepts, tools, and skills using **Mike Meyers' CompTIA Network+ All-in-One Exam Guide (6th Edition)**.
-
-This guide is perfect for:
-- 🧑‍🎓 Students preparing for **CompTIA Network+**
-- 🛠️ Hands-on lab learners
-- 💼 Future IT professionals
-- 📚 IT130 Class Success!
+> Knowledge Base for Networking Concepts, Labs, Terms, and Exam Preparation  
+> Based on Mike Meyers' CompTIA Network+ (6th Edition)
 
 ---
 
-## 📚 Contents by Chapter
+## 📚 Chapters
 
-| Chapter | Title | Description |
-|--------|------------------------------|-------------|
-| [Chapter 1](./Chapter-1:-CompTIA-Network%2B-Overview) | CompTIA Network+ Overview | Learn what the exam covers and how to prepare. |
-| [Chapter 2](./Chapter-2:-Network-Models) | Network Models | Understand OSI & TCP/IP layers, data flow, encapsulation. |
-| [Chapter 3](./Chapter-3:-Cabling-and-Topology) | Cabling & Topology | Explore topologies, cable types, connectors, standards. |
-| [Chapter 4](./Chapter-4:-Ethernet-Basics) | Ethernet Basics | Dive into Ethernet, MAC addresses, CSMA/CD, frames. |
-| [Chapter 5](./Chapter-5:-Modern-Ethernet) | Modern Ethernet | Gigabit Ethernet, fiber, duplex, troubleshooting. |
-| [Chapter 6](./Chapter-6:-Installing-a-Physical-Network) | Installing a Network | Learn how to set up cables, NICs, switches, test links. |
-| [Chapter 7](./Chapter-7:-TCP-IP-Basics) | TCP/IP Basics | Understand IPv4/IPv6, subnets, protocols, ping. |
-| [Chapter 8](./Chapter-8:-Routing) | Routing | Routing tables, static/dynamic routing, NAT, RIP, OSPF. |
-| [Chapter 9](./Chapter-9:-TCP-IP-Applications) | TCP/IP Applications | DHCP, DNS, HTTP, FTP, Email, troubleshooting tools. |
-
----
-
-## 🧪 Upcoming Sections
-- Chapter 10: Network Naming
-- Chapter 11: Securing TCP/IP
-- Chapter 12: VLANs & Switches
-- Chapter 13: IPv6
-- Chapter 14: WAN & Remote Connectivity
-- Chapter 15: Wireless Networking
-- Chapter 16: Virtualization
-- Chapter 17: Real-World Network Design
-- Chapter 18: Risk Management
-- Chapter 19: Security Practices
-- Chapter 20: Troubleshooting Strategies
+| Chapter | Title | Link |
+|---------|------------------------------|------|
+| 1 | [[Chapters/Chapter 1: CompTIA Network+ Overview]] | Overview of Certification & Exam |
+| 2 | [[Chapters/Chapter 2: Network Models]] | OSI & TCP/IP Models, Encapsulation |
+| 3 | [[Chapters/Chapter 3: Cabling and Topology]] | Topologies, Cables, Connectors |
+| 4 | [[Chapters/Chapter 4: Ethernet Basics]] | Frames, MAC Address, CSMA/CD |
+| 5 | [[Chapters/Chapter 5: Modern Ethernet]] | Fast Ethernet, Gigabit, Fiber |
+| 6 | [[Chapters/Chapter 6: Installing a Physical Network]] | Hardware Setup, Tools |
+| 7 | [[Chapters/Chapter 7: TCP/IP Basics]] | IPv4/IPv6, Subnetting, Protocols |
+| 8 | [[Chapters/Chapter 8: Routing]] | Routers, NAT, Routing Protocols |
+| 9 | [[Chapters/Chapter 9: TCP/IP Applications]] | DHCP, DNS, FTP, Web Protocols |
 
 ---
 
-## 🔧 Tools & Resources
+## 🔤 Glossary (Key Terms & Concepts)
 
-- 💡 [Lab Exercises](./Labs)
-- 🔁 [Flashcards](./Flashcards)
-- 🧠 [Key Terms Glossary](./Glossary)
-- ✅ [Practice Quizzes](./Practice-Tests)
-- 🧩 [Diagrams & Cheat Sheets](./Diagrams)
+| Term | Link |
+|------|------|
+| [[Glossary/MAC Address]] | Unique Hardware Identifier |
+| [[Glossary/IP Address]] | Logical Network Address |
+| [[Glossary/Switch]] | Layer 2 Device |
+| [[Glossary/Router]] | Layer 3 Device |
+| [[Glossary/DHCP]] | Dynamic IP Assignment |
+| [[Glossary/NAT]] | Private to Public IP Translation |
+| [[Glossary/VLAN]] | Virtual LAN |
+| [[Glossary/OSI Model]] | 7-Layer Network Model |
+| [[Glossary/TCP]] | Reliable Transport Protocol |
+| [[Glossary/UDP]] | Unreliable, Fast Transport Protocol |
+
+*(More Terms Coming...)*
 
 ---
 
-## 🙌 Contribute
-Want to contribute or add notes from class?
-- Fork this repo
-- Edit pages or add new ones
-- Submit a pull request
+## 🧪 Labs (Hands-On Practice)
+
+- [[Labs/Lab 1: Identify Network Components]]
+- [[Labs/Lab 2: Subnetting Practice]]
+- [[Labs/Lab 3: Use Command Line Tools]]
 
 ---
 
-**Built with ❤️ for IT130 Networking students**
+## 📊 Diagrams (Visual Learning)
 
-> “The network is the computer.” – Sun Microsystems
+- [[Diagrams/OSI Layer Diagram]]
+- [[Diagrams/Ethernet Frame Format]]
+- [[Diagrams/IP Address Classes]]
+- [[Diagrams/Subnet Mask Table]]
+
+---
+
+## 📝 Practice Tests
+
+- [[Practice Tests/Chapter 1 Quiz]]
+- [[Practice Tests/Chapter 2 Quiz]]
+- [[Practice Tests/Chapter 3 Quiz]]
+
+---
+
+## 📚 Resources
+
+- [[Resources/Study Tips]]
+- [[Resources/Useful Tools]]
+- [[Resources/Command Line Cheat Sheet]]
+- [[Resources/Downloadable PDFs]]
+
+---
+
+## ✍️ Contribute to this Wiki!
+
+Help us improve:
+- Add more Glossary Terms
+- Expand Lab Exercises
+- Share Diagrams
+- Suggest Practice Questions
+
+Fork → Edit → Pull Request 💡
+
+---
+
+> Built with ❤️ for IT130 Networking Students  
+> Organized by [[RAMI BUAAMER]]
