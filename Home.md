@@ -1,72 +1,81 @@
 # 🧠 IT130 Networking Wiki
 
-Your official knowledge base for Networking Concepts, Labs, Terms, and Exam Preparation.  
-Built for IT130 Class Students based on Mike Meyers' CompTIA Network+ (6th Edition).
+A Tree-Structured Learning Space for Networking Knowledge  
+→ Start Big → Explore Deeper → Master Networking  
+
+Built for: IT130 Class | CompTIA Network+ | Real-World Networking Skills
 
 ---
 
-## 📚 Chapters (Lessons & Concepts)
+## 📚 Chapters (Root Level - Main Hubs)
 
-1. [[Chapter 1]] - CompTIA Network+ Overview  
-2. [[Chapter 2]] - Network Models (OSI & TCP/IP)  
-3. [[Chapter 3]] - Cabling and Topology  
-4. [[Chapter 4]] - Ethernet Basics  
-5. [[Chapter 5]] - Modern Ethernet  
-6. [[Chapter 6]] - Installing a Physical Network  
-7. [[Chapter 7]] - TCP/IP Basics  
-8. [[Chapter 8]] - Routing  
-9. [[Chapter 9]] - TCP/IP Applications  
+### [[Chapter 1]] — CompTIA Network+ Overview
+*Explore the value of certification, exam structure, and preparation strategy.*
+
+---
+
+### [[Chapter 2]] — Network Models
+*Understand OSI & TCP/IP Models and how data flows in a network.*
+
+Explore deeper:
+- [[OSI Model]] (7 Layers - Structure)
+- [[TCP/IP Model]] (4 Layers - Practical use)
+- [[Encapsulation]] (Data wrapping process)
+
+---
+
+### [[Chapter 3]] — Cabling and Topology
+*Learn how networks are physically and logically built.*
+
+Explore deeper:
+- [[Network Topologies]] (Star, Bus, Ring, Mesh)
+- [[Cable Types]] (Twisted Pair, Coaxial, Fiber Optic)
+- [[Network Tools]] (Cable Tester, Crimper, Punchdown Tool)
+- [[Cabling Standards]] (TIA/EIA-568A, B)
+
+---
+
+### [[Chapter 4]] — Ethernet Basics
+*Learn about frames, MAC addresses, and Ethernet communication.*
+
+Explore deeper:
+- [[Ethernet Frame Structure]]
+- [[MAC Address]]
+- [[Collision vs Broadcast Domains]]
+
+---
+
+### Chapter 5 and Beyond → Coming Soon...
 
 ---
 
 ## 🔤 Glossary
-
-→ Go to: [[Glossary]]  
-*A central place to search & learn networking terms.*
+→ Explore all technical terms alphabetically here: [[Glossary]]
 
 ---
 
 ## 🧪 Labs
-
-→ Go to: [[Labs]]  
-*Hands-on lab exercises and practice tasks.*
+→ Practical exercises and tasks: [[Labs]]
 
 ---
 
 ## 📊 Diagrams
-
-→ Go to: [[Diagrams]]  
-*Network diagrams, charts, and visual learning aids.*
+→ Visual learning aids & charts: [[Diagrams]]
 
 ---
 
 ## 📝 Practice Tests
-
-→ Go to: [[Practice Tests]]  
-*Quizzes and practice questions for self-testing.*
+→ Quizzes and self-checks: [[Practice Tests]]
 
 ---
 
 ## 📚 Resources
-
-- [[Study Tips]]  
-- [[Command Line Cheat Sheet]]  
-- [[Useful Tools]]  
-- [[Downloadable PDF Notes]]  
-
----
-
-## ✍️ Contribute to This Wiki
-
-- Add more Glossary Terms  
-- Expand Labs  
-- Suggest Quiz Questions  
-- Improve Diagrams  
-- Share Knowledge!
-
-Fork → Edit → Pull Request → Merge 🔥
+- [[Study Tips]]
+- [[Command Line Cheat Sheet]]
+- [[Useful Tools]]
+- [[Downloadable PDF Notes]]
 
 ---
 
-> Built & Maintained with ❤️ for IT130 Networking Class  
-> By: RAMI BUAAMER
+> Built and Maintained with ❤️ by RAMI BUAAMER  
+> IT130 Networking Wiki Project  
