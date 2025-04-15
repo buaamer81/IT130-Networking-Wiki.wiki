@@ -34,4 +34,50 @@ It passes the data to the Transport Layer for delivery.
 |----------|---------|---------|
 | [[HTTP]] / [[HTTPS]] | Web browsing | 80 / 443 |
 | [[FTP]] / [[SFTP]] / [[TFTP]] | File transfers | 21, 22, 69 |
-| [[SMTP]], [[IMAP]], [[POP3]] |
+| [[SMTP]], [[IMAP]], [[POP3]] | Email | 25, 143, 110 |
+| [[DNS]] | Domain name resolution | 53 |
+| [[DHCP]] | Dynamic IP assignment | 67 / 68 |
+| [[SNMP]] | Network monitoring | 161 / 162 |
+| [[Telnet]] / [[SSH]] | Remote access | 23 / 22 |
+
+---
+
+## 🧠 Real-Life Scenario
+
+> When you visit `https://example.com` using a browser:
+- Application Layer uses [[HTTPS]] protocol to request the webpage.
+- The server responds using the same protocol.
+- The browser displays the content for you.
+
+---
+
+## 🧪 Troubleshooting Application Layer
+
+| Issue | Possible Cause |
+|-------|----------------|
+| Website won't load | DNS issue, wrong URL, server down |
+| Email won't send/receive | SMTP/IMAP settings incorrect |
+| Can't download files | FTP port blocked by firewall |
+| Incorrect DNS resolution | Check DNS configuration or use `nslookup` |
+
+---
+
+## 📊 Visual Aids
+
+- [[TCP-IP Layer Protocol Map]]
+- [[Port Numbers Table]]
+
+---
+
+## 🔁 Related Pages
+
+- [[TCP/IP Model Overview]]  
+- [[Transport Layer (TCP/IP)]]  
+- [[HTTP]]  
+- [[DNS]]  
+- [[FTP]]  
+- [[SMTP]]
+
+---
+
+Return to: [[TCP/IP Model Overview]]
