@@ -2,129 +2,55 @@
 
 ---
 
-## 📘 Summary
+## 📘 Big Picture Summary
 
-This chapter explains how network devices are physically and logically connected using different topologies and cabling standards. It also covers the types of cables, connectors, and tools used to build networks.
+This chapter explains how network devices are physically and logically connected using:
 
----
-
-## 🧠 Key Concepts
-
----
-
-## Network Topologies (Logical & Physical Layouts)
-
-| Topology | Description | Pros | Cons |
-|----------|-------------|------|------|
-| [[Bus Topology]] | Single backbone cable | Cheap | Single point of failure |
-| [[Ring Topology]] | Devices in a circular loop | Easy to troubleshoot | Break = network down |
-| [[Star Topology]] | Devices connect to a central [[Switch]] | Most common | Central device failure risk |
-| [[Mesh Topology]] | Every device connected to every other | High redundancy | Very expensive |
+- [[Network Topologies]] → The structure/layout of a network.
+- [[Cable Types]] → Physical cables used to connect devices.
+- [[Network Tools]] → Tools used for installation and troubleshooting.
+- [[Cabling Standards]] → Rules and guidelines for cabling.
 
 ---
 
-## Types of Network Cables
+## 🌳 Explore Deeper (Dive Into Topics)
 
-### 1. Twisted Pair Cable
-- [[UTP]] (Unshielded Twisted Pair)
-- [[STP]] (Shielded Twisted Pair)
+### Network Design:
+- [[Network Topologies]] (Star, Bus, Ring, Mesh)
 
-| Category | Speed | Max Length |
-|----------|-------|------------|
-| Cat 5e | 1 Gbps | 100 meters |
-| Cat 6 | 1-10 Gbps | 100 meters |
-| Cat 6a | 10 Gbps | 100 meters |
+### Physical Cabling:
+- [[Cable Types]] (Twisted Pair, Coaxial, Fiber Optic)
 
----
+### Tools of the Trade:
+- [[Network Tools]] (Cable Tester, Crimper, Punchdown Tool)
 
-### 2. [[Coaxial Cable]]
-- Used for cable internet, older networks  
-- Connectors: [[BNC]], [[F-Type]]
+### Standards and Rules:
+- [[Cabling Standards]] (TIA/EIA-568A, 568B, Crossover Cable)
 
 ---
 
-### 3. [[Fiber Optic Cable]]
-- Uses light signals  
-- Very high speed & long distance  
-- Types: [[Single-mode]], [[Multi-mode]]
-
----
-
-## Connectors
-
-| Connector | Used for |
-|-----------|----------|
-| [[RJ-45]] | Ethernet (Twisted Pair) |
-| [[RJ-11]] | Telephone lines |
-| [[BNC]] | Coaxial connections |
-| [[SC]], [[ST]], [[LC]] | Fiber optic cables |
-
----
-
-## Cabling Standards
-
-| Standard | Purpose |
-|----------|---------|
-| [[TIA/EIA-568A]] | Ethernet wiring scheme |
-| [[TIA/EIA-568B]] | Alternative wiring scheme |
-
-- [[Straight-Through Cable]] → Different devices  
-- [[Crossover Cable]] → Similar devices (PC to PC)
-
----
-
-## Network Tools
-
-- [[Cable Tester]]  
-- [[Crimper]]  
-- [[Punchdown Tool]]  
-- [[Tone Generator & Probe]]  
-
----
-
-## 🔗 Internal Links (More details)
-
-- [[MAC Address]] (found in Ethernet cabling context)
-- [[Switch]] (used in Star Topology)
-- [[Ethernet Basics]] → Next Chapter
-- [[Lab 2]] → Cable Building and Testing Exercise
-- [[Ethernet Frame Diagram]] → See how data flows inside Ethernet cables
-
----
-
-## 📊 Visual Aids
-
+## 📊 Visual Aids:
 - [[Network Topology Diagram]]  
 - [[Cable Standards Chart]]  
 
 ---
 
-## 📝 Practice Questions
+## 📝 Practice Questions:
+1. Name the 4 common types of network topologies.
+2. Which cable is commonly used for Ethernet?
+3. What is a Crossover Cable used for?
 
-1. Which topology uses a single backbone cable?
-   - a) Star  
-   - b) Mesh  
-   - c) Bus  
-   - d) Ring  
-   > ✅ Answer: c) Bus
-
-2. Which connector is used for Ethernet cabling?
-   - a) RJ-11  
-   - b) RJ-45  
-   - c) SC  
-   - d) BNC  
-   > ✅ Answer: b) RJ-45
+(Answers in topic pages)
 
 ---
 
-## 🔁 Related Terms
+## 🔁 Related Terms:
 - [[Star Topology]]
+- [[RJ-45]]
+- [[MAC Address]]
+- [[TIA/EIA-568A]]
 - [[UTP]]
 - [[STP]]
-- [[RJ-45]]
-- [[TIA/EIA-568A]]
-- [[Cable Tester]]
-- [[MAC Address]]
 
 ---
 
