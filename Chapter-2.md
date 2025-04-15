@@ -4,49 +4,95 @@
 
 ## 📘 Big Picture Summary
 
-This chapter explains how network communication works using layered models like:
+This chapter explains how devices communicate across networks using models that provide structure and rules for data transmission.
 
-- The [[OSI Model]] — A 7-layer theoretical model for understanding network communication.
-- The [[TCP/IP Model]] — A 4-layer practical model used in real networks.
-- [[Encapsulation]] — The process of data wrapping as it moves through layers.
+The two primary models are:
+- [[OSI Model]] — Theoretical 7-layer model for understanding networking communication.
+- [[TCP/IP Model]] — Practical 4-layer model used in real-world networking.
 
-These models help visualize, troubleshoot, and design networks in a structured way.
-
----
-
-## 🌳 Explore Deeper (Dive Into Topics)
-
-### Network Models:
-- [[OSI Model]] → Understand each of the 7 layers  
-- [[TCP/IP Model]] → Real-world 4-layer model  
-- [[Encapsulation]] → How data is packaged  
+Understanding these models is crucial for troubleshooting, design, and real-life networking skills.
 
 ---
 
-## 📊 Visual Aids:
-- [[OSI Layer Diagram]]  
-- [[Encapsulation Flow Diagram]]  
+## 🌳 Explore Deeper (Topics in this Chapter)
+
+### Network Models Introduction
+- [[Network Models Overview]] → What is a model, why it exists, and basic concepts.
 
 ---
 
-## 📝 Practice Questions:
-
-1. What does OSI stand for?
-2. How many layers are in the TCP/IP model?
-3. What is Encapsulation in networking?
-
-(Answers inside each topic page)
+### OSI Model → The 7 Layers
+- [[OSI Model Overview]]
+  - [[Layer 7: Application Layer]]
+  - [[Layer 6: Presentation Layer]]
+  - [[Layer 5: Session Layer]]
+  - [[Layer 4: Transport Layer]]
+  - [[Layer 3: Network Layer]]
+  - [[Layer 2: Data Link Layer]]
+  - [[Layer 1: Physical Layer]]
 
 ---
 
-## 🔁 Related Terms:
+### TCP/IP Model → The 4 Layers
+- [[TCP/IP Model Overview]]
+  - Application Layer
+  - Transport Layer
+  - Internet Layer
+  - Network Interface (Link Layer)
+
+---
+
+### Encapsulation Process
+- [[Encapsulation Explained]] → Wrapping data at each layer for transmission.
+
+---
+
+### Protocol Data Units (PDU)
+- [[PDU at Each Layer]] → Matching layers with correct unit names.
+
+---
+
+### OSI vs TCP/IP Comparison
+- [[OSI vs TCP-IP Comparison Table]]
+
+---
+
+### Protocols and Devices at Each Layer
+- [[Protocols and Devices Per Layer]] → Real-world usage examples.
+
+---
+
+## 📊 Visual Aids
+- [[OSI Layer Diagram]]
+- [[Encapsulation Flow Diagram]]
+- [[PDU Flow Table]]
+
+---
+
+## 🧪 Labs and Practice
+- [[Lab 1: OSI Layer Simulation]]
+- [[Lab 2: Wireshark Packet Dissection]]
+
+---
+
+## 📝 Practice Questions
+1. What is the main purpose of the OSI Model?
+2. How many layers are in the TCP/IP Model?
+3. What is encapsulation in networking?
+4. What layer uses the term 'Packet'?
+5. Which model is most used today?
+
+(Answers in related pages)
+
+---
+
+## 🔁 Related Terms
 - [[MAC Address]]
 - [[IP Address]]
 - [[TCP]]
 - [[UDP]]
-- [[Segment]]
-- [[Packet]]
-- [[Frame]]
+- [[Switch]]
+- [[Router]]
 
 ---
 
