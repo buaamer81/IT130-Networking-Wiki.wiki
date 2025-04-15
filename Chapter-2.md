@@ -34,7 +34,7 @@ Understanding these models is crucial for troubleshooting, design, and real-life
 ---
 
 ### TCP/IP Model → The 4 Layers
-- [[TCP/IP Model Overview]]
+- [[TCP/IP Model Overview|OSI Model]]
   - Application Layer
   - Transport Layer
   - Internet Layer
