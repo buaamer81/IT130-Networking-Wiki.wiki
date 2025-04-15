@@ -32,4 +32,44 @@ At the receiving end, **decapsulation** occurs — each layer reads and removes 
 ---
 
 ## 📊 Encapsulation Visual Flow
+[Application Data] ↓ [Transport Header + Data] → Segment ↓ [IP Header + Segment] → Packet ↓ [MAC Header + Packet + FCS] → Frame ↓ [Electrical/Radio/Optical Signal] → Bits on the wire
+
+lua
+Copy
+Edit
+
+Each layer **encapsulates** the data it receives from the layer above.
+
+---
+
+## 📚 Why Encapsulation Matters
+
+- Enables **layer independence** (each layer doesn’t need to understand all others)
+- Helps **protocol modularity and extensibility**
+- Simplifies **troubleshooting** (Wireshark shows headers from each layer)
+- Enables secure transmission with **encryption layers**
+
+---
+
+## 🔧 Tools to See Encapsulation in Action
+
+- [[Wireshark]] → Captures and visualizes packet headers at each layer
+- `ping`, `tracert`, `nslookup` → Show Layer 3-4 data exchange
+- Router/switch logs → Show encapsulated frame forwarding
+
+---
+
+## 🔁 Related Pages
+
+- [[OSI Model Overview]]
+- [[TCP/IP Model Overview]]
+- [[PDU at Each Layer]]
+- [[Ethernet Frame Structure]]
+- [[IP Packet Structure]]
+- [[MAC Address]]
+- [[Segment vs Packet vs Frame]]
+
+---
+
+Return to: [[Chapter 2]]
 
