@@ -53,7 +53,7 @@ This process is known as [[Encapsulation]] → [[Transmission]] → [[Decapsulat
 
 ## 🔁 Related Pages
 
-- [[OSI Model Overview]]  
+- [[OSI Model Overview|OSI Model]]  
 - [[TCP/IP Model Overview]]  
 - [[Encapsulation Explained]]  
 - [[PDU at Each Layer]]
