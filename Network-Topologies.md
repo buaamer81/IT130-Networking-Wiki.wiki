@@ -70,4 +70,4 @@ Topologies impact performance, fault tolerance, and scalability.
 
 ---
 
-Return to: [[Chapter 3: Cabling and Topology]]
+Return to: [[Chapter 3]]
