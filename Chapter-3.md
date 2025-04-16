@@ -7,7 +7,7 @@
 This chapter explains how network devices are physically and logically connected using:
 
 - [[Network Topologies]] → The structure/layout of a network.
-- [[Cable Types]] → Physical cables used to connect devices.
+- [[Cabling and Connectors]] → Physical cables used to connect devices.
 - [[Network Tools]] → Tools used for installation and troubleshooting.
 - [[Cabling Standards]] → Rules and guidelines for cabling.
 
@@ -19,7 +19,7 @@ This chapter explains how network devices are physically and logically connected
 - [[Network Topologies]] (Star, Bus, Ring, Mesh)
 
 ### Physical Cabling:
-- [[Cable Types]] (Twisted Pair, Coaxial, Fiber Optic)
+- [[Cabling and Connectors]] (Twisted Pair, Coaxial, Fiber Optic)
 
 ### Tools of the Trade:
 - [[Network Tools]] (Cable Tester, Crimper, Punchdown Tool)
