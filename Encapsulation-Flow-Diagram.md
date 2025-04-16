@@ -12,7 +12,7 @@ This diagram visually represents the **encapsulation process** — how data is w
 
 ![Encapsulation Flow Diagram](encapsulation_flow_diagram.png)
 
-*(Replace with your actual file path)*
+![image](https://github.com/user-attachments/assets/382e4325-2598-4a2b-a2b4-68c5656a1aa0)
 
 ---
 
