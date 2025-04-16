@@ -29,6 +29,8 @@ An Ethernet frame contains the following fields in order:
 ## 📦 Sample Ethernet Frame Diagram
 
 > A simple visual is provided below to illustrate the structure (see PNG below).
+![image](https://github.com/user-attachments/assets/90bc4ce8-3ed8-4f61-8432-b5251cfea865)
+
 
 ---
 
