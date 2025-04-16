@@ -10,6 +10,7 @@ This chapter explains how network devices are physically and logically connected
 - [[Cabling and Connectors]] → Physical cables used to connect devices.
 - [[Network Tools]] → Tools used for installation and troubleshooting.
 - [[Cabling Standards]] → Rules and guidelines for cabling.
+- [[Networking Industry Standards — IEEE]] →  Guidelines for Networkiong.
 
 ---
 
