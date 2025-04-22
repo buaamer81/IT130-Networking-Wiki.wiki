@@ -41,6 +41,17 @@ Explore deeper:
 
 ---
 
+### [[Chapter 4]] —  Ethernet Standards
+*Learn about Speeds & media—from Fast‑Ethernet to 10‑GbE.*
+
+Explore deeper:
+- [[100BASE‑T/FX/SX]]
+- [[1000BASE‑T/SX/LX]]
+- [[10GBASE‑SR/LR/ER ]]
+- [[Fiber connector types]]
+- [[PoE classes]]
+
+---
 ### Chapter 4 and Beyond → Coming Soon...
 
 ---
