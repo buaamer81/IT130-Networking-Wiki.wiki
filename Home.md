@@ -9,12 +9,8 @@ Built for: IT130 Class | CompTIA Network+ | Real-World Networking Skills
 
 ## 📚 Chapters (Root Level - Main Hubs)
 
-### [[Chapter 1]] — CompTIA Network+ Overview
-*Explore the value of certification, exam structure, and preparation strategy.*
 
----
-
-### [[Chapter 2]] — Network Models
+### [[Chapter 1]] — Network Models
 *Understand OSI & TCP/IP Models and how data flows in a network.*
 
 Explore deeper:
@@ -24,7 +20,7 @@ Explore deeper:
 
 ---
 
-### [[Chapter 3]] — Cabling and Topology
+### [[Chapter 2]] — Cabling and Topology
 *Learn how networks are physically and logically built.*
 
 Explore deeper:
@@ -35,7 +31,7 @@ Explore deeper:
 
 ---
 
-### [[Chapter 4]] — Ethernet Basics
+### [[Chapter 3]] — Ethernet Basics
 *Learn about frames, MAC addresses, and Ethernet communication.*
 
 Explore deeper:
@@ -45,7 +41,7 @@ Explore deeper:
 
 ---
 
-### Chapter 5 and Beyond → Coming Soon...
+### Chapter 4 and Beyond → Coming Soon...
 
 ---
 
