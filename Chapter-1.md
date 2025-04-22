@@ -1,4 +1,4 @@
-# Chapter 2: Network Models
+# Chapter 1: Network Models
 
 ---
 
