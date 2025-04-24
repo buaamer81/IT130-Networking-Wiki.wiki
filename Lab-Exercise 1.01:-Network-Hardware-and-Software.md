@@ -64,19 +64,19 @@ Open Command Prompt and type:
 ipconfig /all
 ```
 
-🔍 Record:
+## 🔍 Record:
 
-IPv4 Address
+-    IPv4 Address
 
-Physical (MAC) Address
+-    Physical (MAC) Address
 
-Default Gateway
+-    Default Gateway
 
-📘 OSI Layers:
+## 📘 OSI Layers:
 
-MAC Address → Layer 2
+- MAC Address → Layer 2
 
-IP Address → Layer 3
+- IP Address → Layer 3
 
 
 ---
@@ -116,6 +116,7 @@ Here’s a sample format you can fill in:
 - Default Gateway: 192.168.0.1
 - Manufacturer: Intel Corporation
 - Connected To: Netgear GS308 (Switch)
+```
 
 ## 📤 Submission Format
 
