@@ -130,6 +130,9 @@ If submitting this lab for grading:
     - Your **Name**
     - Course: **IT130 Networking**
     - Assignment: **Lab Exercise 1.01**
+- View full summary: See local repo → `labs/Lab-1.01/`
+-Reports: `Lab-1.01_With_Screenshots.docx`
+-Screenshots: stored in `/labs/Lab-1.01/screenshots/`
 
 ---
 
