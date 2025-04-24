@@ -70,8 +70,11 @@ Understanding these models is crucial for troubleshooting, design, and real-life
 ---
 
 ## 🧪 Labs and Practice
-- [[Lab 1: OSI Layer Simulation]]
-- [[Lab 2: Wireshark Packet Dissection]]
+- [[Lab Exercise 1.01: Network Hardware and Software]]
+- [[Lab Exercise 1.02: netstat, ping, and tracert]]
+- [[Lab Exercise 1.03: The OSI Model]]
+- [[Lab Exercise 1.04: OSI Model Presentation]]
+-[[Lab Exercise 1.05: Networking (in Another Sense) and Staying Current with Industry]]
 
 ---
 
