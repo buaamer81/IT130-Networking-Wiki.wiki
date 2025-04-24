@@ -62,7 +62,7 @@ Open Command Prompt and type:
 
 ```bash
 ipconfig /all
-
+```
 
 🔍 Record:
 
