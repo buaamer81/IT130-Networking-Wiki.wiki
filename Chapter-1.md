@@ -79,11 +79,15 @@ Understanding these models is crucial for troubleshooting, design, and real-life
 ---
 
 ## 📝 Practice Questions
-1. What is the main purpose of the OSI Model?
+1. List the seven OSI layers in order from top to bottom.
+2. What is the main purpose of the OSI Model?
 2. How many layers are in the TCP/IP Model?
-3. What is encapsulation in networking?
+3. What is encapsulation in networking?Describe the process from App to Physical.
 4. What layer uses the term 'Packet'?
 5. Which model is most used today?
+6. What are two reasons the TCP/IP model is more common than OSI in real networks?
+7. Compare TCP/IP layers to OSI layers. Which OSI layers are combined in the TCP/IP model?
+8. What command do you use to view active connections? To test IP reachability?
 
 (Answers in related pages)
 
