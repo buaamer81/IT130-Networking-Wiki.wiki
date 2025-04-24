@@ -157,6 +157,6 @@ If submitting this lab for grading:
 
 ---
 
-⬅️ Return to: [[Chapter 1: Network Models]] | [[Labs]]
+⬅️ Return to: [[Chapter 1]] | [[Labs]]
 
 
