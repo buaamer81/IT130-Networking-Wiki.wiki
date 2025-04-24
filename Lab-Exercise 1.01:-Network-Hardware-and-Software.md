@@ -66,9 +66,9 @@ ipconfig /all
 
 🔍 ** Record**:
 
--   ** IPv4 Address**
+-   **IPv4 Address**
 
--   ** Physical (MAC) Address**
+-   **Physical (MAC) Address**
 
 -    **Default Gateway**
 
