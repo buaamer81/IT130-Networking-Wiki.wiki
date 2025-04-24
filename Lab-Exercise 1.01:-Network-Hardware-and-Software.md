@@ -64,13 +64,13 @@ Open Command Prompt and type:
 ipconfig /all
 ```
 
-#### 🔍 Record:
+🔍 ** Record**:
 
--    IPv4 Address
+-   ** IPv4 Address**
 
--    Physical (MAC) Address
+-   ** Physical (MAC) Address**
 
--    Default Gateway
+-    **Default Gateway**
 
 #### 📘 OSI Layers:
 
