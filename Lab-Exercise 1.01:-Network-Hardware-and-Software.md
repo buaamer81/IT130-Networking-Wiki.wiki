@@ -64,7 +64,7 @@ Open Command Prompt and type:
 ipconfig /all
 ```
 
-## 🔍 Record:
+#### 🔍 Record:
 
 -    IPv4 Address
 
@@ -72,7 +72,7 @@ ipconfig /all
 
 -    Default Gateway
 
-## 📘 OSI Layers:
+#### 📘 OSI Layers:
 
 - MAC Address → Layer 2
 
